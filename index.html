@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les 24 ans de Stéphanie – Ski & Chill</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #eaf2fb, #ffffff);
+      color: #1f3c5b;
+    }
+
+    header {
+      position: relative;
+      height: 100vh;
+      background-image: url('bild1.jpeg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: 55% center; 
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    header::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.35),
+        rgba(0,0,0,0.55)
+      );
+    }
+
+    .hero {
+      position: relative;
+      z-index: 1;
+      color: #fff;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero h2 {
+      font-size: 1.6rem;
+      font-weight: 400;
+      margin-top: 10px;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 1.1rem;
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    h3 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #3b6ea5;
+    }
+
+    ul { list-style: none; }
+    ul li { margin-bottom: 10px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 30px;
+      background: #3b6ea5;
+      color: #fff;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .cta {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .cta button {
+      background: #1f3c5b;
+      color: #fff;
+      border: none;
+      padding: 15px 35px;
+      border-radius: 40px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .cta button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    /* ✅ Ajustements Mobile */
+    @media (max-width: 768px) {
+      header {
+        background-position: 60% center; /* ✅ recadrage pour mobile */
+      }
+      .hero h1 { font-size: 2.2rem; }
+      .hero h2 { font-size: 1.3rem; }
+      .hero p  { font-size: 1rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="hero">
+    <h1>Les 24 ans de Stéphanie 🎉</h1>
+    <h2>Week-end Ski & Chill ❄️🏔️</h2>
+    <p>Du vendredi 6 au dimanche 8 février<br/>Toulouse • Montagne</p>
+  </div>
+</header>
+
+<section>
+  <div class="card">
+    <span class="badge">📅 Programme</span>
+    <div class="grid">
+      <div>
+        <h3>Vendredi</h3>
+        <ul>
+          <li>🍹 Soirée sans alcool</li>
+          <li>🎬 Cinéma KDX (places offertes)</li>
+          <li>😴 Dodo tôt</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Samedi</h3>
+        <ul>
+          <li>⏰ Debout à 6h</li>
+          <li>⛷️ Journée ski à la montagne</li>
+          <li>🌙 Soirée surprise (à confirmer)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Dimanche</h3>
+        <ul>
+          <li>🧀 Brunch raclette</li>
+          <li>🚗 Retour des invités</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="badge">ℹ️ Infos pratiques</span>
+    <ul>
+      <li>✔️ Repas, hébergement et trajets sur Toulouse pris en charge</li>
+      <li>✔️ Cinéma offert</li>
+      <li>⚠️ À prévoir : forfait ski + location matériel (~70 €)</li>
+    </ul>
+  </div>
+
+  <div class="cta">
+    <button onclick="window.open(
+      'https://wa.me/33769592038?text=' + 
+      encodeURIComponent('Coucou Stéphanie 😄 Je confirme ma présence pour tes 24 ans (6–8 février) 🎉❄️'),
+      '_blank'
+    )">
+      Confirmer ma présence
+    </button>
+  </div>
+</section>
+
+<footer>
+  Week-end Ski & Chill • Stéphanie • 24 ans
+</footer>
+
+</body>
+</html>
